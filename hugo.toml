@@ -1,0 +1,17 @@
+baseURL = "/"
+languageCode = "en-us"
+title = "SpeedFix Mechanic Shop"
+theme = "archie"
+
+enableRobotsTXT = true
+
+[pagination]
+pagerSize = 3
+
+[params]
+mode = "dark"
+home = "Home"
+subtitle = "Professional Auto Repair & Maintenance"
+
+[author]
+name = "SpeedFix Auto Repair"
